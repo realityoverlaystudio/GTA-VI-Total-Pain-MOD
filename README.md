@@ -1,9 +1,10 @@
-![Total Pain R61 Beta by Reality Overlay. A backward dive in slow motion.](media/total-pain-wide.gif)
+![Total Pain R61 Beta by Reality Overlay. A backward dive, two diving shootouts and a roll into aim.](media/total-pain-wide.webp)
 
-# Total Pain
+# Total Pain — GTA VI Combat Mod
 
-**A Max Payne 3–inspired combat mod for GTA VI single-player on Windows.**  
-[**Download R61 Beta**](https://github.com/realityoverlaystudio/Total-Pain/releases/tag/r61-beta) · [Controls](#controls) · [Reality Overlay Discord](https://discord.gg/cTsUg5QuBp)
+**Bring Max Payne 3–style shootdodging, slow motion and akimbo pistols to GTA VI single-player on Windows.**
+
+[**Download R61 Beta**](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/tag/r61-beta) · [Menu](#in-game-menu) · [Controls](#controls) · [Known issues](#known-issues-and-next-fixes) · [Reality Overlay Discord](https://discord.gg/cTsUg5QuBp)
 
 Dive across the street, turn in midair and keep firing after you hit the ground. Stay on your side, roll onto your back or push straight up into a run. You decide when the dive ends.
 
@@ -23,6 +24,18 @@ Already using the previous beta? Select the same folder in Setup, choose **Unins
 ## Compatibility
 
 Setup has installation checks for **Vodka** 0.7.5, 0.7.6, 0.7.7, 0.8.1 and 0.9.0, and **LarpCity Community NVIDIA** 1.3.1 and 1.4-rc.3. Full gameplay testing on 1.4-rc.3 is still pending.
+
+## In-game menu
+
+Press **F4** or hold **L1 / LB** and click **both sticks**. Use the arrow keys or D-pad to move through the menu and change a setting. Press **Enter** or **Cross / A** to select, then **Backspace** or **Circle / B** to go back.
+
+| Main menu | Guide & controls |
+| --- | --- |
+| ![R61 main menu with Dive Slow-Mo set to 3.5 seconds and Rapid Fire enabled](media/menu-home.png) | ![Controller guide for swapping shoulders, pairing pistols and taking cover](media/menu-guide.png) |
+| **Dive camera** | **Give weapons** |
+| ![Camera mode, distance, height and easing controls](media/menu-camera.png) | ![Two military pistols, two K17 automatics or a pump shotgun](media/menu-weapons.png) |
+
+**Give Weapons** can replace pistols if your holsters are full.
 
 ## Controls
 
@@ -55,11 +68,18 @@ Set **Dive Slow-Mo** to your preferred duration or turn it off. Adjust camera he
 | --- | --- |
 | ![Backward dive in slow motion](media/backward-dive.gif) | ![Combat roll](media/roll.gif) |
 
+## Known issues and next fixes
+
+- **Startup delay.** You can enter the world before the mod is ready. Wait for **TOTAL PAIN · READY** before trying F4 or a dive. We’re working on shortening that gap.
+- **Getting up while moving.** We’ve had a report of a sudden right-leg kick when getting up from a face-down dive with WASD or the stick held. R61 includes a correction. We’re checking whether it still happens as walking resumes.
+- **LarpCity 1.3.1 on exit.** The game window can reopen after you close it, even without the mod. Avoid launching a second instance. We’ll retest shutdown alongside runner updates.
+
+**Our next test pass** will cover physical controller input, weapon pairing and reloading, plus full gameplay checks on Vodka 0.9.0 and LarpCity 1.4-rc.3 with this installer.
+
 ## Beta notes
 
 - Requires an existing Windows x64 game setup. The game and runner are distributed separately.
 - If F4 does nothing, close the runner's F10 overlay and focus the game. Wait for the ready banner. If it never appears, close the game and run **Verify** in Setup.
-- LarpCity 1.3.1 can reopen its window on exit. Avoid starting a second instance.
 - The beta installer is unsigned. Compare its SHA-256 with the checksum in the corresponding release.
 
 Found a rough transition? Share the runner and version, control device, weapon and move that led to it. A clip starting just before the issue is especially useful.
