@@ -4,7 +4,7 @@
 
 **Bring Max Payne 3–style shootdodging, slow motion and akimbo pistols to GTA VI single-player on Windows.**
 
-**New in R61 Beta — LMB support.** One installer now supports LMB, Vodka and LarpCity.
+**Fixed: Total Pain not loading when VISE is running (error -301).** One installer supports LMB, Vodka and LarpCity. If you already have R61, download the new installer and click **Update**.
 
 [**Download R61 Beta**](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/tag/r61-beta) · [Menu](#in-game-menu) · [Controls](#controls) · [Known issues](#known-issues-and-next-fixes) · [Reality Overlay Discord](https://discord.gg/cTsUg5QuBp)
 
@@ -25,7 +25,7 @@ Dive across the street, turn in midair and keep firing after you hit the ground.
 
 ## Compatibility
 
-We confirmed the **READY** banner and **F4** menu in game on **LMB 0.8.1**, **Vodka 0.7.7** and **LarpCity 1.3.1**. Setup accepts other LMB versions. Other runner versions have yet to be tested with this update.
+On **Vodka 0.7.7 with VISE 0.6.0**, we confirmed the READY banner, F4 menu and a dive with VISE still running. **VISE 0.9.1** remains untested. We also confirmed READY and a dive on **LMB 0.8.1**, and READY on **LarpCity 1.3.1**. Setup accepts other LMB versions, but we haven’t tested them.
 
 **First launch on LMB** — Leave the game open while shaders build. This took about 13 minutes on our test PC. To quit, use **Pause → Exit Game**. On Zen 5, follow the `lmb.toml` instructions if Setup stops.
 
