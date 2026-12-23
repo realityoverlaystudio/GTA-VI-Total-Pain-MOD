@@ -4,9 +4,11 @@
 
 **Bring Max Payne 3–style shootdodging, slow motion and akimbo pistols to GTA VI single-player on Windows.**
 
-**Press F3 to open Total Pain.** The new key avoids a conflict with the VISE menu. Controller users still hold **L1 / LB** and click **both sticks**.
+**Americas Launcher update.** Setup now detects LMB and portable Vodka installations through Americas Launcher. If the launcher switches Vodka folders, Setup warns you so you can select the active folder.
 
-This update includes the fix for error **-301**, which prevented Total Pain from loading alongside VISE. One installer supports LMB, Vodka and LarpCity. If you already have R61, download the new installer and click **Update**.
+**Press F3 to open Total Pain.** This key avoids a conflict with the VISE menu. Controller users still hold **L1 / LB** and click **both sticks**.
+
+R61 includes the fix for error **-301**, which prevented Total Pain from loading alongside VISE. One installer supports LMB, Vodka and LarpCity. If you already have R61, download the new installer and click **Update**.
 
 [**Download R61 Beta**](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/tag/r61-beta) · [Menu](#in-game-menu) · [Controls](#controls) · [Known issues](#known-issues-and-next-fixes) · [Reality Overlay Discord](https://discord.gg/cTsUg5QuBp)
 
@@ -27,9 +29,11 @@ Dive across the street, turn in midair and keep firing after you hit the ground.
 
 ## Compatibility
 
-Total Pain reached **READY** on **Vodka 0.7.7** with both **VISE 0.9.1** and **0.9.8**. We verified that F3 opened and closed the menu with 0.9.1. The menu check on 0.9.8 is still pending.
+We tested **Update**, **Play**, the **READY** banner, **F3** and dives with **LMB 0.8.1** and **Vodka 0.7.7** through portable **Americas Launcher 3.5.7**. Both runners were already installed. We disabled shader warmup for the LMB test.
 
-**LMB 0.8.1** and **LarpCity 1.3.1** passed installation checks. We tested both in game on the previous build. Setup accepts other LMB versions, but we haven’t tested them.
+On **Vodka 0.7.7** with **VISE 0.9.8** and **Kerosene 0.14.5-alpha**, we confirmed the menu opened, then tested left, right and backward dives and getting up.
+
+**LarpCity 1.3.1** passed installation checks. We last tested it in game on an earlier build. Other LMB versions remain untested.
 
 If F3 triggers two actions, check whether you enabled the optional VISE examples `session_logger_hud` or `ui_kit_help`. Both also use F3.
 
@@ -80,6 +84,9 @@ Set **Dive Slow-Mo** to your preferred duration or turn it off. Adjust camera he
 
 ## Known issues and next fixes
 
+- **Lucia’s pump shotgun.** Total Pain is tuned for Jason. During a backward dive, Lucia can aim down and behind her. Standing aim worked in our test.
+- **F3 on Vodka.** Kerosene also uses F3 for Clean Recording, so pressing it can trigger both actions. Close the Total Pain menu before diving.
+- **Switching to standalone play.** If Setup says “The launcher runner changed. Select it again.” while you’re deliberately switching to the same folder outside Americas Launcher, close the game, move only `Total Pain R61/americas.txt` out of the installation folder and retry **Update**.
 - **Startup delay.** You can enter the world before the mod is ready. Wait for **TOTAL PAIN · READY** before trying F3 or a dive. We’re working on shortening that gap.
 - **Getting up while moving.** We’ve had a report of a sudden right-leg kick when getting up from a face-down dive with WASD or the stick held. R61 includes a correction. We’re checking whether it still happens as walking resumes.
 - **LarpCity 1.3.1 on exit.** The game window can reopen after you close it, even without the mod. Avoid launching a second instance. We’ll retest shutdown alongside runner updates.
