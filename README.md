@@ -4,7 +4,9 @@
 
 **Bring Max Payne 3–style shootdodging, slow motion and akimbo pistols to GTA VI single-player on Windows.**
 
-**Fixed: Total Pain not loading when VISE is running (error -301).** One installer supports LMB, Vodka and LarpCity. If you already have R61, download the new installer and click **Update**.
+**Press F3 to open Total Pain.** The new key avoids a conflict with the VISE menu. Controller users still hold **L1 / LB** and click **both sticks**.
+
+This update includes the fix for error **-301**, which prevented Total Pain from loading alongside VISE. One installer supports LMB, Vodka and LarpCity. If you already have R61, download the new installer and click **Update**.
 
 [**Download R61 Beta**](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/tag/r61-beta) · [Menu](#in-game-menu) · [Controls](#controls) · [Known issues](#known-issues-and-next-fixes) · [Reality Overlay Discord](https://discord.gg/cTsUg5QuBp)
 
@@ -25,13 +27,17 @@ Dive across the street, turn in midair and keep firing after you hit the ground.
 
 ## Compatibility
 
-On **Vodka 0.7.7 with VISE 0.6.0**, we confirmed the READY banner, F4 menu and a dive with VISE still running. **VISE 0.9.1** remains untested. We also confirmed READY and a dive on **LMB 0.8.1**, and READY on **LarpCity 1.3.1**. Setup accepts other LMB versions, but we haven’t tested them.
+Total Pain reached **READY** on **Vodka 0.7.7** with both **VISE 0.9.1** and **0.9.8**. We verified that F3 opened and closed the menu with 0.9.1. The menu check on 0.9.8 is still pending.
+
+**LMB 0.8.1** and **LarpCity 1.3.1** passed installation checks. We tested both in game on the previous build. Setup accepts other LMB versions, but we haven’t tested them.
+
+If F3 triggers two actions, check whether you enabled the optional VISE examples `session_logger_hud` or `ui_kit_help`. Both also use F3.
 
 **First launch on LMB** — Leave the game open while shaders build. This took about 13 minutes on our test PC. To quit, use **Pause → Exit Game**. On Zen 5, follow the `lmb.toml` instructions if Setup stops.
 
 ## In-game menu
 
-Press **F4** or hold **L1 / LB** and click **both sticks**. Use the arrow keys or D-pad to move through the menu and change a setting. Press **Enter** or **Cross / A** to select, then **Backspace** or **Circle / B** to go back.
+Press **F3** or hold **L1 / LB** and click **both sticks**. Use the arrow keys or D-pad to move through the menu and change a setting. Press **Enter** or **Cross / A** to select, then **Backspace** or **Circle / B** to go back.
 
 | Main menu | Guide & controls |
 | --- | --- |
@@ -45,7 +51,7 @@ Press **F4** or hold **L1 / LB** and click **both sticks**. Use the arrow keys o
 
 | Move | Keyboard and mouse | Controller |
 | --- | --- | --- |
-| Open menu | F4 | Hold L1 / LB and click both sticks |
+| Open menu | F3 | Hold L1 / LB and click both sticks |
 | Dive | Move and double-tap Space | Move and double-tap Cross / A |
 | Aim in the air or on the ground | Mouse | Right stick |
 | Stay down | Release movement | Release left stick |
@@ -74,7 +80,7 @@ Set **Dive Slow-Mo** to your preferred duration or turn it off. Adjust camera he
 
 ## Known issues and next fixes
 
-- **Startup delay.** You can enter the world before the mod is ready. Wait for **TOTAL PAIN · READY** before trying F4 or a dive. We’re working on shortening that gap.
+- **Startup delay.** You can enter the world before the mod is ready. Wait for **TOTAL PAIN · READY** before trying F3 or a dive. We’re working on shortening that gap.
 - **Getting up while moving.** We’ve had a report of a sudden right-leg kick when getting up from a face-down dive with WASD or the stick held. R61 includes a correction. We’re checking whether it still happens as walking resumes.
 - **LarpCity 1.3.1 on exit.** The game window can reopen after you close it, even without the mod. Avoid launching a second instance. We’ll retest shutdown alongside runner updates.
 
@@ -83,7 +89,7 @@ Set **Dive Slow-Mo** to your preferred duration or turn it off. Adjust camera he
 ## Beta notes
 
 - Requires an existing Windows x64 game setup. The game and runner are distributed separately.
-- If F4 does nothing, close the runner's F10 overlay and focus the game. Wait for the ready banner. If it never appears, close the game and run **Verify** in Setup.
+- If F3 does nothing, close the runner's F10 overlay and focus the game. Wait for the ready banner. If it never appears, close the game and run **Verify** in Setup.
 - The beta installer is unsigned. Compare its SHA-256 with the checksum in the corresponding release. Testing on physical Intel and Zen 5 systems and a full antivirus scan are pending.
 
 Found a rough transition? Share the runner and version, control device, weapon and move that led to it. A clip starting just before the issue is especially useful.
