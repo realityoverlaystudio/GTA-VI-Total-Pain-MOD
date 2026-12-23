@@ -4,11 +4,19 @@
 
 **Bring Max Payne 3–style shootdodging, slow motion and akimbo pistols to GTA VI single-player on Windows.**
 
-**Americas Launcher update.** Setup now detects LMB and portable Vodka installations through Americas Launcher. If the launcher switches Vodka folders, Setup warns you so you can select the active folder.
+**R61 Beta · Focus fix**
 
-**Press F3 to open Total Pain.** This key avoids a conflict with the VISE menu. Controller users still hold **L1 / LB** and click **both sticks**.
+Total Pain no longer blocks the game’s Focus mode. **Caps Lock** toggles Focus on Vodka. **L3 + R3** is the controller shortcut. We verified Caps Lock in game and tested the stick clicks in code. A physical controller check is still pending.
 
-R61 includes the fix for error **-301**, which prevented Total Pain from loading alongside VISE. One installer supports LMB, Vodka and LarpCity. If you already have R61, download the new installer and click **Update**.
+**Already playing?** Close the game, run the new Setup, pick the same folder and click **Update**. Your settings carry over.
+
+**F3 opens Total Pain** without opening the VISE menu. On a controller, hold **L1 / LB** and click **both sticks** to open Total Pain.
+
+This build includes the fix for **error -301** that prevented Total Pain from starting on Vodka with VISE.
+
+**Using ModMee?** Update to **0.42.3**. Versions 0.42.0 and earlier can stop with an “outfit pool validation failed” error.
+
+Setup detects LMB and portable Vodka releases through **Americas Launcher**. If the launcher switches Vodka folders, select the active folder when prompted.
 
 [**Download R61 Beta**](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/tag/r61-beta) · [Menu](#in-game-menu) · [Controls](#controls) · [Known issues](#known-issues-and-next-fixes) · [Reality Overlay Discord](https://discord.gg/cTsUg5QuBp)
 
@@ -29,11 +37,11 @@ Dive across the street, turn in midair and keep firing after you hit the ground.
 
 ## Compatibility
 
-We tested **Update**, **Play**, the **READY** banner, **F3** and dives with **LMB 0.8.1** and **Vodka 0.7.7** through portable **Americas Launcher 3.5.7**. Both runners were already installed. We disabled shader warmup for the LMB test.
+**Vodka 0.9.2** starts new profiles with mods off. Enable **native mods** and **Total Pain** in the active profile. After a Vodka update, the first launch can take a while as shaders build. Leave the game open until **TOTAL PAIN · READY** appears.
 
-On **Vodka 0.7.7** with **VISE 0.9.8** and **Kerosene 0.14.5-alpha**, we confirmed the menu opened, then tested left, right and backward dives and getting up.
+**Tested on Vodka 0.9.2** with VISE 0.9.8, Kerosene and ModMee 0.42.3. We verified the ready banner, F3 menu, a right dive, getting up, rolling, Focus on and off with Caps Lock, and shoulder swap with C. This test skipped the full shader build.
 
-**LarpCity 1.3.1** passed installation checks. We last tested it in game on an earlier build. Other LMB versions remain untested.
+**Earlier R61 tests.** We updated and launched **LMB 0.8.1** and **Vodka 0.7.7** through portable **Americas Launcher 3.5.7**. Both reached READY and supported the F3 menu and dives. We also reached READY on LarpCity 1.3.1. We haven’t retested LMB or LarpCity in game with the Focus fix. Setup accepts other LMB versions, but they remain untested.
 
 If F3 triggers two actions, check whether you enabled the optional VISE examples `session_logger_hud` or `ui_kit_help`. Both also use F3.
 
@@ -56,6 +64,7 @@ Press **F3** or hold **L1 / LB** and click **both sticks**. Use the arrow keys o
 | Move | Keyboard and mouse | Controller |
 | --- | --- | --- |
 | Open menu | F3 | Hold L1 / LB and click both sticks |
+| Game Focus | Caps Lock on Vodka | L3 + R3 (physical pad check pending) |
 | Dive | Move and double-tap Space | Move and double-tap Cross / A |
 | Aim in the air or on the ground | Mouse | Right stick |
 | Stay down | Release movement | Release left stick |
