@@ -4,6 +4,8 @@
 
 **Bring Max Payne 3–style shootdodging, slow motion and akimbo pistols to GTA VI single-player on Windows.**
 
+**New in R61 Beta — LMB support.** One installer now supports LMB, Vodka and LarpCity.
+
 [**Download R61 Beta**](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/tag/r61-beta) · [Menu](#in-game-menu) · [Controls](#controls) · [Known issues](#known-issues-and-next-fixes) · [Reality Overlay Discord](https://discord.gg/cTsUg5QuBp)
 
 Dive across the street, turn in midair and keep firing after you hit the ground. Stay on your side, roll onto your back or push straight up into a run. You decide when the dive ends.
@@ -15,15 +17,17 @@ Dive across the street, turn in midair and keep firing after you hit the ground.
 ## Install
 
 1. Close the game. Download **Total-Pain-R61-Setup.exe** from the **Releases** section of this repository.
-2. Open Setup and select **Vodka** or **LarpCity**. If you use Americas Launcher, choose the runner you normally play through. To browse manually, select the folder containing `vodka.exe` or `bin/larp.exe`.
-3. Click **Install**. Setup verifies the files. Launch the game the way you normally do.
+2. Open Setup and select your **LMB**, **Vodka** or **LarpCity** folder. If you use Americas Launcher, choose the runner you normally play through. To browse manually, select the folder containing `vodka.exe` or `bin/larp.exe`.
+3. Click **Install** for a fresh copy or **Update** to keep your settings. Setup verifies the files. Launch the game the way you normally do.
 4. Wait for **TOTAL PAIN · READY** while the game has focus. The menu and weapon wheel may finish loading after your character appears. Total Pain starts enabled on a fresh install.
 
-Already using the previous beta? Select the same folder in Setup, choose **Uninstall** and keep your settings when prompted. Then click **Install**. Use **Verify** to check an existing installation of this build.
+**Updating an earlier beta?** Select the same folder and click **Update**. If only `TotalPain.dll` remains, choose **Repair** or **Back up & repair** when prompted. Use **Verify** to check an existing installation.
 
 ## Compatibility
 
-Setup has installation checks for **Vodka** 0.7.5, 0.7.6, 0.7.7, 0.8.1 and 0.9.0, and **LarpCity Community NVIDIA** 1.3.1 and 1.4-rc.3. Full gameplay testing on 1.4-rc.3 is still pending.
+We confirmed the **READY** banner and **F4** menu in game on **LMB 0.8.1**, **Vodka 0.7.7** and **LarpCity 1.3.1**. Setup accepts other LMB versions. Other runner versions have yet to be tested with this update.
+
+**First launch on LMB** — Leave the game open while shaders build. This took about 13 minutes on our test PC. To quit, use **Pause → Exit Game**. On Zen 5, follow the `lmb.toml` instructions if Setup stops.
 
 ## In-game menu
 
@@ -80,7 +84,7 @@ Set **Dive Slow-Mo** to your preferred duration or turn it off. Adjust camera he
 
 - Requires an existing Windows x64 game setup. The game and runner are distributed separately.
 - If F4 does nothing, close the runner's F10 overlay and focus the game. Wait for the ready banner. If it never appears, close the game and run **Verify** in Setup.
-- The beta installer is unsigned. Compare its SHA-256 with the checksum in the corresponding release.
+- The beta installer is unsigned. Compare its SHA-256 with the checksum in the corresponding release. Testing on physical Intel and Zen 5 systems and a full antivirus scan are pending.
 
 Found a rough transition? Share the runner and version, control device, weapon and move that led to it. A clip starting just before the issue is especially useful.
 
