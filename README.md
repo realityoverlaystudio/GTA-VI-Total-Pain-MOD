@@ -2,25 +2,13 @@
 
 # Total Pain — GTA VI Combat Mod
 
-**Bring Max Payne 3–style shootdodging, slow motion and akimbo pistols to GTA VI single-player on Windows.**
+**R61 Beta · Expect some jank.** For now, we recommend playing as Jason.
 
-**R61 Beta · Focus fix**
-
-Total Pain no longer blocks the game’s Focus mode. **Caps Lock** toggles Focus on Vodka. **L3 + R3** is the controller shortcut. We verified Caps Lock in game and tested the stick clicks in code. A physical controller check is still pending.
-
-**Already playing?** Close the game, run the new Setup, pick the same folder and click **Update**. Your settings carry over.
-
-**F3 opens Total Pain** without opening the VISE menu. On a controller, hold **L1 / LB** and click **both sticks** to open Total Pain.
-
-This build includes the fix for **error -301** that prevented Total Pain from starting on Vodka with VISE.
-
-**Using ModMee?** Update to **0.42.3**. Versions 0.42.0 and earlier can stop with an “outfit pool validation failed” error.
-
-Setup detects LMB and portable Vodka releases through **Americas Launcher**. If the launcher switches Vodka folders, select the active folder when prompted.
+Dive in slow motion, turn in midair and keep firing after you land. Total Pain adds Max Payne 3–style shootdodging, 360° ground aiming, combat rolls and dual pistols to GTA VI single-player on Windows.
 
 [**Download R61 Beta**](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/tag/r61-beta) · [Menu](#in-game-menu) · [Controls](#controls) · [Known issues](#known-issues-and-next-fixes) · [Reality Overlay Discord](https://discord.gg/cTsUg5QuBp)
 
-Dive across the street, turn in midair and keep firing after you hit the ground. Stay on your side, roll onto your back or push straight up into a run. You decide when the dive ends.
+**First dive** · Wait for **TOTAL PAIN · READY**, then move and double-tap **Space** or **Cross / A**. Release movement to stay down.
 
 | Two pistols, two triggers | Aim from the ground |
 | --- | --- |
@@ -36,6 +24,12 @@ Dive across the street, turn in midair and keep firing after you hit the ground.
 **Updating an earlier beta?** Select the same folder and click **Update**. If only `TotalPain.dll` remains, choose **Repair** or **Back up & repair** when prompted. Use **Verify** to check an existing installation.
 
 ## Compatibility
+
+**Focus fix.** Total Pain no longer blocks the game’s Focus mode. We tested **Caps Lock** on Vodka. **L3 + R3** still needs a physical controller check. This build also fixes **error -301** when starting Vodka with VISE. **F3** opens Total Pain separately from the VISE menu.
+
+**Using ModMee?** Update to **0.42.3**. Versions 0.42.0 and earlier can stop with an “outfit pool validation failed” error.
+
+Setup detects LMB and portable Vodka through **Americas Launcher**. If the launcher switches Vodka folders, select the active folder when prompted.
 
 **Vodka 0.9.2** starts new profiles with mods off. Enable **native mods** and **Total Pain** in the active profile. After a Vodka update, the first launch can take a while as shaders build. Leave the game open until **TOTAL PAIN · READY** appears.
 
