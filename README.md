@@ -1,12 +1,12 @@
 ![Total Pain R61 Beta by Reality Overlay. A backward dive, two diving shootouts and a roll into aim.](media/total-pain-wide.webp)
 
-# Total Pain — GTA VI Combat Mod
+# Total Pain — GTA VI Combat Mod · R61 Beta (Dec 24 Update)
 
-**R61 Beta · Expect some jank.** For now, we recommend playing as Jason.
+**Expect some jank.**
 
 Dive in slow motion, turn in midair and keep firing after you land. Total Pain adds Max Payne 3–style shootdodging, 360° ground aiming, combat rolls and dual pistols to GTA VI single-player on Windows.
 
-[**Download R61 Beta**](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/tag/r61-beta) · [Menu](#in-game-menu) · [Controls](#controls) · [Known issues](#known-issues-and-next-fixes) · [Reality Overlay Discord](https://discord.gg/cTsUg5QuBp)
+[**Download R61 Beta**](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/tag/r61-beta) · [Menu](#in-game-menu) · [Controls](#controls) · [Still open](#still-open) · [Reality Overlay Discord](https://discord.gg/cTsUg5QuBp)
 
 **First dive** · Wait for **TOTAL PAIN · READY**, then move and double-tap **Space** or **Cross / A**. Release movement to stay down.
 
@@ -21,25 +21,33 @@ Dive in slow motion, turn in midair and keep firing after you land. Total Pain a
 3. Click **Install** for a fresh copy or **Update** to keep your settings. Setup verifies the files. Launch the game the way you normally do.
 4. Wait for **TOTAL PAIN · READY** while the game has focus. The menu and weapon wheel may finish loading after your character appears. Total Pain starts enabled on a fresh install.
 
-**Updating an earlier beta?** Select the same folder and click **Update**. If only `TotalPain.dll` remains, choose **Repair** or **Back up & repair** when prompted. Use **Verify** to check an existing installation.
+**Already playing?** Close the game, download the new **Total-Pain-R61-Setup.exe** once, select the same folder and click **Update**. Older installers don’t have the update checker.
+
+## Fixed
+
+- Getting up after a dive no longer sends a leg swinging sideways. If the dive animation fails to start, you can get back up.
+- Pistols sit more securely in the hand during dives and get-ups. Lucia now aims forward in a dive and can fire her right pistol.
+- Fixed startup error -301 on Vodka with VISE and restored the game’s Focus mode.
+- Setup now finds LMB and portable Vodka through Americas Launcher, including installs with the game executable in a subfolder.
+
+## Streamlined
+
+- Press a movement key just before landing to get straight back up. Release movement to stay down.
+- Use **Focus Filter** in the F3 menu to turn off the blue tint while keeping Focus active.
+- **Update** keeps your settings. When you open Setup, it checks GitHub for a newer installer and offers it if available.
+- If the mod fails to start, Setup explains common causes. **Copy report** collects details for support. Review folder names and recent log entries before sharing.
 
 ## Compatibility
 
-**Focus fix.** Total Pain no longer blocks the game’s Focus mode. We tested **Caps Lock** on Vodka. **L3 + R3** still needs a physical controller check. This build also fixes **error -301** when starting Vodka with VISE. **F3** opens Total Pain separately from the VISE menu.
+**Tested in this build**
 
-**Using ModMee?** Update to **0.42.3**. Versions 0.42.0 and earlier can stop with an “outfit pool validation failed” error.
+The menu and backward dive worked on Vodka 0.9.0 with VISE 0.9.8 and Kerosene, LMB 0.8.1 and LarpCity 1.3.1. Get-ups and rolls also passed on LMB and LarpCity. We didn’t repeat shooting or pistol pairing in these runs. Focus with L3 + R3 still needs a physical controller test.
 
-Setup detects LMB and portable Vodka through **Americas Launcher**. If the launcher switches Vodka folders, select the active folder when prompted.
+**Vodka 0.9.2** starts new profiles with mods off. Enable **native mods** and **Total Pain** in the active profile. Earlier R61 testing covered this version with VISE 0.9.8, Kerosene and ModMee 0.42.3. If you use ModMee, update to **0.42.3**. Versions through 0.42.0 can fail at startup.
 
-**Vodka 0.9.2** starts new profiles with mods off. Enable **native mods** and **Total Pain** in the active profile. After a Vodka update, the first launch can take a while as shaders build. Leave the game open until **TOTAL PAIN · READY** appears.
+**LMB** was tested on 0.8.1 through Americas Launcher 3.5.7 with shader warm-up disabled. Other LMB versions are untested. On your first launch, let the shaders finish building. Use **Pause → Exit Game** to quit. On Zen 5, follow Setup’s instructions for `lmb.toml` if prompted.
 
-**Tested on Vodka 0.9.2** with VISE 0.9.8, Kerosene and ModMee 0.42.3. We verified the ready banner, F3 menu, a right dive, getting up, rolling, Focus on and off with Caps Lock, and shoulder swap with C. This test skipped the full shader build.
-
-**Earlier R61 tests.** We updated and launched **LMB 0.8.1** and **Vodka 0.7.7** through portable **Americas Launcher 3.5.7**. Both reached READY and supported the F3 menu and dives. We also reached READY on LarpCity 1.3.1. We haven’t retested LMB or LarpCity in game with the Focus fix. Setup accepts other LMB versions, but they remain untested.
-
-If F3 triggers two actions, check whether you enabled the optional VISE examples `session_logger_hud` or `ui_kit_help`. Both also use F3.
-
-**First launch on LMB** — Leave the game open while shaders build. This took about 13 minutes on our test PC. To quit, use **Pause → Exit Game**. On Zen 5, follow the `lmb.toml` instructions if Setup stops.
+**Americas Launcher** users should choose their active runner in Setup. If the launcher switches Vodka folders, select the new folder when prompted.
 
 ## In-game menu
 
@@ -85,22 +93,35 @@ Set **Dive Slow-Mo** to your preferred duration or turn it off. Adjust camera he
 | --- | --- |
 | ![Backward dive in slow motion](media/backward-dive.gif) | ![Combat roll](media/roll.gif) |
 
-## Known issues and next fixes
+<a id="known-issues-and-next-fixes"></a>
 
-- **Lucia’s pump shotgun.** Total Pain is tuned for Jason. During a backward dive, Lucia can aim down and behind her. Standing aim worked in our test.
-- **F3 on Vodka.** Kerosene also uses F3 for Clean Recording, so pressing it can trigger both actions. Close the Total Pain menu before diving.
+## Still open
+
+- Drawing a pistol as you dive while running can still cause a loose grip on the first dive.
+- A single weapon can fire from the ground without using ammo. Dual pistols use ammo normally.
+- Using **Give Weapons** while holding a pistol can leave you empty-handed and block the weapon wheel. Open and close the F3 menu to recover.
+- Kerosene also uses F3 for Clean Recording, so pressing it can trigger both actions.
+- **Player report, unconfirmed** — R3 shoulder swap may interfere with first-person look and scoped aiming on a controller.
 - **Switching to standalone play.** If Setup says “The launcher runner changed. Select it again.” while you’re deliberately switching to the same folder outside Americas Launcher, close the game, move only `Total Pain R61/americas.txt` out of the installation folder and retry **Update**.
-- **Startup delay.** You can enter the world before the mod is ready. Wait for **TOTAL PAIN · READY** before trying F3 or a dive. We’re working on shortening that gap.
-- **Getting up while moving.** We’ve had a report of a sudden right-leg kick when getting up from a face-down dive with WASD or the stick held. R61 includes a correction. We’re checking whether it still happens as walking resumes.
 - **LarpCity 1.3.1 on exit.** The game window can reopen after you close it, even without the mod. Avoid launching a second instance. We’ll retest shutdown alongside runner updates.
 
-**Our next test pass** will cover physical controller input, weapon pairing and reloading, plus full gameplay checks on Vodka 0.9.0 and LarpCity 1.4-rc.3 with this installer.
+## Troubleshooting
+
+If **TOTAL PAIN · READY** never appears, close the game, reopen Setup and select the same folder. Check the startup message or use **Verify install**. If only `TotalPain.dll` remains, choose **Repair** or **Back up & repair**. **Copy report** includes mod names, folder names and recent log entries. Review it before sharing.
+
+### Uninstall
+
+Close the game, run Setup again, select the same folder and click **Uninstall**. Choose **Yes** to keep Total Pain settings or **No** to remove them too. **Cancel** leaves the mod installed. Saves and unrelated mods stay in place.
 
 ## Beta notes
 
-- Requires an existing Windows x64 game setup. The game and runner are distributed separately.
-- If F3 does nothing, close the runner's F10 overlay and focus the game. Wait for the ready banner. If it never appears, close the game and run **Verify** in Setup.
-- The beta installer is unsigned. Compare its SHA-256 with the checksum in the corresponding release. Testing on physical Intel and Zen 5 systems and a full antivirus scan are pending.
+Requires an existing Windows x64 game setup. The game and runner are separate. The installer is unsigned. Testing on physical Intel and Zen 5 PCs and a full antivirus scan are pending.
+
+**Installer SHA-256**
+
+```text
+8a1e30a56780864b5b8407c87040d7bb406edd394b49b53d6211c5a608c964be
+```
 
 Found a rough transition? Share the runner and version, control device, weapon and move that led to it. A clip starting just before the issue is especially useful.
 
