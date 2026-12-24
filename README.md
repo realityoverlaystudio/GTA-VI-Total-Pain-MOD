@@ -104,4 +104,8 @@ Set **Dive Slow-Mo** to your preferred duration or turn it off. Adjust camera he
 
 Found a rough transition? Share the runner and version, control device, weapon and move that led to it. A clip starting just before the issue is especially useful.
 
+## Source code
+
+[View the selected R61 source and offline tests](src/). The installer, verification checks, settings, menu and input code are public. The gameplay, animation, camera and runtime integration remain private. The playable mod is available from [Releases](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/tag/r61-beta).
+
 Total Pain is an independent Reality Overlay project.
