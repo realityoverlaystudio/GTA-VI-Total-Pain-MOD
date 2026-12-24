@@ -1,0 +1,221 @@
+<Grid xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Name="Page" Width="916" Height="614"
+      Background="#101013" TextElement.Foreground="#F8F7F6" TextElement.FontFamily="Segoe UI"
+      TextElement.FontSize="14" TextOptions.TextFormattingMode="Display">
+  <Grid.Resources>
+    <Style TargetType="Button">
+      <Setter Property="Background" Value="Transparent"/><Setter Property="Foreground" Value="#F8F7F6"/>
+      <Setter Property="BorderBrush" Value="Transparent"/><Setter Property="BorderThickness" Value="1"/>
+      <Setter Property="Padding" Value="10,5"/><Setter Property="FontWeight" Value="SemiBold"/>
+      <Setter Property="Cursor" Value="Hand"/>
+      <Setter Property="Template">
+        <Setter.Value><ControlTemplate TargetType="Button">
+          <Border x:Name="B" Background="{TemplateBinding Background}" CornerRadius="6"
+                  BorderThickness="{TemplateBinding BorderThickness}" BorderBrush="{TemplateBinding BorderBrush}">
+            <Grid><Border x:Name="Hover" CornerRadius="5"/>
+              <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" Margin="{TemplateBinding Padding}"/>
+            </Grid>
+          </Border>
+          <ControlTemplate.Triggers>
+            <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Hover" Property="Background" Value="#22FFFFFF"/></Trigger>
+            <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="B" Property="BorderBrush" Value="#F3D0C9"/></Trigger>
+            <Trigger Property="IsPressed" Value="True"><Setter TargetName="Hover" Property="Background" Value="#33000000"/></Trigger>
+            <Trigger Property="IsEnabled" Value="False"><Setter TargetName="B" Property="Opacity" Value=".61"/></Trigger>
+          </ControlTemplate.Triggers>
+        </ControlTemplate></Setter.Value>
+      </Setter>
+    </Style>
+    <Style x:Key="Small" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+      <Setter Property="Width" Value="32"/><Setter Property="Height" Value="30"/><Setter Property="Padding" Value="0"/>
+    </Style>
+    <Style x:Key="Link" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+      <Setter Property="FontSize" Value="13"/><Setter Property="Padding" Value="6,5"/>
+      <Setter Property="ToolTipService.ShowOnDisabled" Value="True"/>
+    </Style>
+    <Style TargetType="TextBox">
+      <Setter Property="Background" Value="#19191E"/><Setter Property="BorderBrush" Value="#37373E"/>
+      <Setter Property="Foreground" Value="#F1F1F4"/><Setter Property="CaretBrush" Value="White"/>
+      <Setter Property="VerticalContentAlignment" Value="Center"/><Setter Property="Padding" Value="12,0"/>
+      <Setter Property="Template">
+        <Setter.Value><ControlTemplate TargetType="TextBox">
+          <Border CornerRadius="5" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="1">
+            <ScrollViewer x:Name="PART_ContentHost"/>
+          </Border>
+        </ControlTemplate></Setter.Value>
+      </Setter>
+      <Style.Triggers><Trigger Property="IsKeyboardFocused" Value="True"><Setter Property="BorderBrush" Value="#FF474C"/></Trigger></Style.Triggers>
+    </Style>
+    <Style x:Key="Folder" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+      <Setter Property="Width" Value="114"/><Setter Property="Margin" Value="10,0,0,0"/>
+      <Setter Property="BorderBrush" Value="#3A3A41"/><Setter Property="Background" Value="#222228"/>
+    </Style>
+    <DataTemplate x:Key="BrowseContent"><StackPanel Orientation="Horizontal">
+      <Path Stroke="#EAE9ED" StrokeThickness="1.45" StrokeLineJoin="Round" VerticalAlignment="Center"
+            Data="M1 3 H7 L9 5 H17 V15 H1 Z M1 7 H17" Margin="0,0,9,1"/>
+      <TextBlock Text="Browse"/>
+    </StackPanel></DataTemplate>
+  </Grid.Resources>
+  <Grid.RowDefinitions>
+    <RowDefinition Height="310"/><RowDefinition Height="216"/><RowDefinition Height="88"/>
+  </Grid.RowDefinitions>
+  <Grid ClipToBounds="True" Background="Black">
+    <Image x:Name="Art" Stretch="UniformToFill" RenderOptions.BitmapScalingMode="HighQuality"/>
+    <Grid x:Name="Gallery" Width="590" HorizontalAlignment="Right" ClipToBounds="True" Background="Black" Visibility="Collapsed">
+      <Grid.OpacityMask>
+        <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+          <GradientStop Color="Transparent" Offset="0"/>
+          <GradientStop Color="#20000000" Offset=".075"/>
+          <GradientStop Color="#D8000000" Offset=".22"/>
+          <GradientStop Color="Black" Offset=".31"/>
+        </LinearGradientBrush>
+      </Grid.OpacityMask>
+      <MediaElement x:Name="Gameplay" LoadedBehavior="Manual" UnloadedBehavior="Manual" Stretch="UniformToFill" IsMuted="True" ScrubbingEnabled="True"/>
+      <MediaElement x:Name="Pulse" LoadedBehavior="Manual" UnloadedBehavior="Manual" Stretch="Uniform" IsMuted="True" ScrubbingEnabled="True"
+                    Width="470" HorizontalAlignment="Right" Margin="0,0,18,0"/>
+    </Grid>
+    <Rectangle IsHitTestVisible="False"><Rectangle.Fill>
+      <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#E509090C" Offset="0"/><GradientStop Color="#AD09090C" Offset=".29"/>
+        <GradientStop Color="#0009090C" Offset=".64"/>
+      </LinearGradientBrush>
+    </Rectangle.Fill></Rectangle>
+    <Rectangle IsHitTestVisible="False"><Rectangle.Fill>
+      <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#92030305" Offset="0"/><GradientStop Color="#00000000" Offset=".27"/>
+        <GradientStop Color="#00000000" Offset=".68"/><GradientStop Color="#CD09090C" Offset="1"/>
+      </LinearGradientBrush>
+    </Rectangle.Fill></Rectangle>
+    <Border x:Name="Drag" Background="Transparent" VerticalAlignment="Top" Height="74"/>
+    <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="34,23,0,0" IsHitTestVisible="False">
+      <Viewbox Width="63"><Canvas Width="160" Height="60">
+        <Path Stroke="White" StrokeThickness="8.1" StrokeStartLineCap="Round" StrokeEndLineCap="Round"
+              Data="M5 5h.04M15 5h.04M25 5h.04M35 5h.04M45 5h.04M55 5h.04M5 15h.04M15 15h.04M55 15h.04M65 15h.04M5 25h.04M15 25h.04M55 25h.04M65 25h.04M5 35h.04M15 35h.04M25 35h.04M35 35h.04M45 35h.04M55 35h.04M5 45h.04M15 45h.04M45 45h.04M55 45h.04M5 55h.04M15 55h.04M55 55h.04M65 55h.04"/>
+        <Path Stroke="#FF3036" StrokeThickness="8.1" StrokeStartLineCap="Round" StrokeEndLineCap="Round"
+              Data="M95 5h.04M105 5h.04M115 5h.04M125 5h.04M135 5h.04M145 5h.04M85 15h.04M95 15h.04M105 15h.04M115 15h.04M125 15h.04M135 15h.04M145 15h.04M155 15h.04M85 25h.04M95 25h.04M145 25h.04M155 25h.04M85 35h.04M95 35h.04M145 35h.04M155 35h.04M85 45h.04M95 45h.04M105 45h.04M115 45h.04M125 45h.04M135 45h.04M145 45h.04M155 45h.04M95 55h.04M105 55h.04M115 55h.04M125 55h.04M135 55h.04M145 55h.04"/>
+      </Canvas></Viewbox>
+      <TextBlock FontWeight="Black" FontSize="13" LineHeight="12.5" LineStackingStrategy="BlockLineHeight" Margin="11,0,0,0" Text="REALITY&#10;OVERLAY"/>
+    </StackPanel>
+    <StackPanel Orientation="Horizontal" VerticalAlignment="Top" HorizontalAlignment="Right" Margin="0,12,12,0">
+      <Button x:Name="Min" ToolTip="Minimize" AutomationProperties.Name="Minimize" Style="{StaticResource Small}"><Path Stroke="White" StrokeThickness="1.4" Data="M0 5H12"/></Button>
+      <Button x:Name="Close" ToolTip="Close" AutomationProperties.Name="Close" Style="{StaticResource Small}"><Path Stroke="White" StrokeThickness="1.5" Data="M0 0L11 11M11 0L0 11"/></Button>
+    </StackPanel>
+    <StackPanel VerticalAlignment="Top" HorizontalAlignment="Left" Margin="34,103,0,0" IsHitTestVisible="False">
+      <StackPanel Orientation="Horizontal"><Rectangle Fill="#FF353C" Width="29" Height="3" Margin="0,0,11,0"/>
+        <TextBlock FontFamily="Consolas" FontWeight="Bold" FontSize="13" Foreground="#DDDCE1" Text="GRAND THEFT AUTO VI"/>
+      </StackPanel>
+      <Viewbox Width="356" HorizontalAlignment="Left" Margin="-2,13,0,12">
+        <Canvas Width="540" Height="110" AutomationProperties.Name="Total Pain">
+          <Canvas RenderTransform="1,0,-0.14054,1,16,3">
+            <Path Fill="#F8F6F1" Data="M0 0h56v21H40v83H16V21H0z M76 0h24q18 0 18 18v68q0 18-18 18H76q-17 0-17-18V18Q59 0 76 0ZM86 19q-4 0-4 5v56q0 5 4 5h5q4 0 4-5V24q0-5-4-5Z"/>
+            <Path Fill="#F8F6F1" Canvas.Left="121" Data="M0 0h56v21H40v83H16V21H0z"/>
+            <Path Fill="#F8F6F1" Data="M186 0h35l16 104h-24l-2-19h-16l-2 19h-23zm11 66h12l-6-48Z M240 0h24v83h24v21h-48z"/>
+            <Path Fill="#FF3339" Data="M310 0h39q20 0 20 19v29q0 19-20 19h-15v37h-24zm24 19v29h7q5 0 5-5V24q0-5-5-5z M433 0h24v104h-24zM463 0h24l15 53V0h20v104h-23l-16-54v54h-20z"/>
+            <Path Fill="#FF3339" Canvas.Left="193" Data="M186 0h35l16 104h-24l-2-19h-16l-2 19h-23zm11 66h12l-6-48Z"/>
+          </Canvas>
+        </Canvas>
+      </Viewbox>
+      <TextBlock x:Name="Edition" Foreground="#DEDBDD" FontWeight="SemiBold"/>
+    </StackPanel>
+    <StackPanel Orientation="Horizontal" VerticalAlignment="Bottom" Margin="27,0,0,16" HorizontalAlignment="Left">
+      <Button x:Name="Discord" Style="{StaticResource Link}">
+        <StackPanel Orientation="Horizontal">
+          <Path x:Name="DiscordIcon" Fill="White" Width="18" Height="15" Stretch="Uniform" Margin="0,0,8,0"/>
+          <TextBlock Text="Join Discord"/>
+        </StackPanel>
+      </Button>
+      <Button x:Name="Website" Style="{StaticResource Link}" Margin="9,0,0,0">
+        <StackPanel Orientation="Horizontal"><TextBlock Text="Website"/>
+          <Path Stroke="White" StrokeThickness="1.4" Data="M1 9L9 1M1 1H9V9" Margin="7,0,0,0" VerticalAlignment="Center"/>
+        </StackPanel>
+      </Button>
+      <TextBlock x:Name="Soon" VerticalAlignment="Center" Margin="9,0,0,0" Text="Coming soon" FontSize="12" Foreground="#B6B5BE"/>
+    </StackPanel>
+    <Border HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,24,16" CornerRadius="7" Background="#B509090D" Padding="3,2">
+      <StackPanel Orientation="Horizontal">
+        <Button x:Name="Play" Style="{StaticResource Small}" AutomationProperties.Name="Pause slideshow"><Path x:Name="PlayIcon" Fill="White" Data="M0 0H3V12H0Z M7 0H10V12H7Z"/></Button>
+        <Button x:Name="Sound" Style="{StaticResource Small}" Visibility="Collapsed" AutomationProperties.Name="Unmute"><Path x:Name="SoundIcon" Stroke="White" StrokeThickness="1.4" StrokeLineJoin="Round"/></Button>
+        <Rectangle Width="1" Height="13" Fill="#5E5C5F" Margin="2,0"/>
+        <Button x:Name="Previous" Style="{StaticResource Small}" ToolTip="Previous" AutomationProperties.Name="Previous slide"><Path Stroke="White" StrokeThickness="1.7" Data="M6 0 L1 5 L6 10"/></Button>
+        <StackPanel x:Name="Dots" Orientation="Horizontal" VerticalAlignment="Center"/>
+        <Button x:Name="Next" Style="{StaticResource Small}" ToolTip="Next" AutomationProperties.Name="Next slide"><Path Stroke="White" StrokeThickness="1.7" Data="M1 0 L6 5 L1 10"/></Button>
+      </StackPanel>
+    </Border>
+  </Grid>
+  <Grid Grid.Row="1" Margin="34,0">
+    <Grid x:Name="Form">
+      <Grid.RowDefinitions>
+        <RowDefinition Height="48"/><RowDefinition Height="42"/><RowDefinition Height="45"/><RowDefinition Height="42"/><RowDefinition/>
+      </Grid.RowDefinitions>
+      <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Bottom">
+        <TextBlock x:Name="FolderLabel" Text="Runner folder" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Bottom" Margin="0,0,14,9"/>
+        <StackPanel x:Name="RunnerChoices" Orientation="Horizontal" Margin="0,0,0,4" VerticalAlignment="Bottom"/>
+      </StackPanel>
+      <TextBlock Text="LarpCity / Vodka / LMB   ·   Windows x64" FontSize="13" Foreground="#AEACB7" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,0,9"/>
+      <DockPanel Grid.Row="1">
+        <Button x:Name="GameBrowse" Style="{StaticResource Folder}" ContentTemplate="{StaticResource BrowseContent}" Content="Browse" DockPanel.Dock="Right" AutomationProperties.Name="Browse for game folder"/>
+        <Grid>
+          <TextBox x:Name="Game" AutomationProperties.Name="Game folder"/>
+          <TextBlock x:Name="FolderPrompt" IsHitTestVisible="False" Visibility="Collapsed"
+                     Margin="14,0" VerticalAlignment="Center" Foreground="#C3C2CB" TextTrimming="CharacterEllipsis"/>
+        </Grid>
+      </DockPanel>
+      <TextBlock Grid.Row="2" x:Name="DestinationLabel" Text="Install location" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Bottom" Margin="0,0,0,9"/>
+      <TextBlock Grid.Row="2" x:Name="Space" Foreground="#AEACB7" FontSize="13" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,0,9"/>
+      <DockPanel Grid.Row="3">
+        <Button x:Name="TargetBrowse" Style="{StaticResource Folder}" ContentTemplate="{StaticResource BrowseContent}" Content="Browse" DockPanel.Dock="Right" AutomationProperties.Name="Browse for installation folder"/>
+        <TextBox x:Name="Target" AutomationProperties.Name="Install location"/>
+      </DockPanel>
+      <TextBlock Grid.Row="4" x:Name="Hint" FontSize="13" Foreground="#B1AFB8" VerticalAlignment="Center"/>
+    </Grid>
+    <StackPanel x:Name="Status" Visibility="Collapsed" VerticalAlignment="Center">
+      <Grid><TextBlock x:Name="Heading" FontWeight="Bold" FontSize="25"/><TextBlock x:Name="Percent" FontFamily="Consolas" Foreground="#FF565A" FontSize="23" HorizontalAlignment="Right" VerticalAlignment="Center"/></Grid>
+      <DockPanel Margin="0,9,0,0">
+        <TextBlock x:Name="Count" DockPanel.Dock="Right" FontFamily="Consolas" Foreground="#B4B3BE" FontSize="14" VerticalAlignment="Center" Margin="12,0,0,0"/>
+        <TextBlock x:Name="Detail" FontSize="14" Foreground="#D1D0D7" TextWrapping="Wrap" MaxHeight="80" TextTrimming="CharacterEllipsis"/>
+      </DockPanel>
+      <Border x:Name="Track" Background="#343438" CornerRadius="4" Height="8" Margin="0,20,0,0">
+        <Border x:Name="Bar" HorizontalAlignment="Left" Width="0" CornerRadius="4">
+          <Border.Background><LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+            <GradientStop Color="#D5182B" Offset="0"/><GradientStop Color="#FF353C" Offset=".63"/><GradientStop Color="#FF5452" Offset="1"/>
+          </LinearGradientBrush></Border.Background>
+        </Border>
+      </Border>
+      <StackPanel x:Name="Steps" Orientation="Horizontal" Visibility="Collapsed" Margin="0,21,0,0"/>
+      <StackPanel x:Name="Shortcut" Visibility="Collapsed" Orientation="Horizontal" Margin="0,19,0,0" TextElement.FontSize="14">
+        <StackPanel.Resources>
+          <Style TargetType="Border"><Setter Property="Background" Value="#25252B"/><Setter Property="BorderBrush" Value="#76767F"/><Setter Property="BorderThickness" Value="1,1,1,2"/><Setter Property="CornerRadius" Value="5"/><Setter Property="Padding" Value="8,3"/></Style>
+        </StackPanel.Resources>
+        <TextBlock Text="Menu:" VerticalAlignment="Center" Foreground="#B7B6BF" Margin="0,0,8,0"/>
+        <Border><TextBlock Text="F3" FontWeight="Bold"/></Border>
+        <TextBlock Text="on keyboard   or" Foreground="#B7B6BF" Margin="8,0" VerticalAlignment="Center"/>
+        <Border><TextBlock Text="L1 / LB" FontWeight="Bold"/></Border>
+        <TextBlock Text="+" Foreground="#B7B6BF" Margin="5,0" VerticalAlignment="Center"/>
+        <Border><TextBlock Text="L3" FontWeight="Bold"/></Border>
+        <TextBlock Text="+" Foreground="#B7B6BF" Margin="5,0" VerticalAlignment="Center"/>
+        <Border><TextBlock Text="R3" FontWeight="Bold"/></Border>
+        <TextBlock Text="on pad. Double-tap Space / A to dive." VerticalAlignment="Center" Margin="8,0,0,0"/>
+      </StackPanel>
+      <TextBlock x:Name="Note" TextTrimming="CharacterEllipsis" FontFamily="Consolas" FontSize="13" Foreground="#A6A5AF" Margin="0,16,0,0"/>
+    </StackPanel>
+  </Grid>
+  <Border Grid.Row="2" BorderBrush="#2C2C31" BorderThickness="0,1,0,0" Background="#0C0C0F" Padding="34,0">
+    <Grid VerticalAlignment="Center">
+      <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Center">
+        <Path Stroke="#C2C1C9" StrokeThickness="1.5" StrokeLineJoin="Round" StrokeEndLineCap="Round" Data="M10 1L18 4V10Q18 16 10 20Q2 16 2 10V4Z M6 10L9 13L14 7" Margin="0,0,10,0" VerticalAlignment="Center"/>
+        <StackPanel>
+          <TextBlock Text="SHA-256 verification" FontWeight="SemiBold" Foreground="#E8E7EB"/>
+          <TextBlock x:Name="Safety" FontSize="12" Foreground="#AEACB8" Margin="0,2,0,0"/>
+        </StackPanel>
+      </StackPanel>
+      <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Height="46">
+        <Button x:Name="Uninstall" Visibility="Collapsed" MinWidth="112" Margin="0,0,10,0" BorderBrush="#6B2B31" Background="#241518" Content="Uninstall" ToolTip="Remove Total Pain while preserving saves and other mods" Padding="15,4"/>
+        <Button x:Name="Secondary" MinWidth="135" BorderBrush="#414146" Content="Verify setup" Padding="19,4"/>
+        <Button x:Name="Primary" MinWidth="168" Margin="12,0,0,0" Background="#EF3038" Padding="21,4" FontSize="15" FontWeight="Bold">
+          <StackPanel Orientation="Horizontal"><TextBlock x:Name="Action" Text="Install"/>
+          <Path x:Name="Arrow" Stroke="White" StrokeThickness="1.8" StrokeLineJoin="Round" Data="M0 6H14 M8 0L14 6 8 12" Margin="14,0,0,0" VerticalAlignment="Center"/></StackPanel>
+        </Button>
+      </StackPanel>
+    </Grid>
+  </Border>
+  <Border Grid.RowSpan="3" BorderBrush="#37373D" BorderThickness="1" IsHitTestVisible="False"/>
+</Grid>
