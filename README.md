@@ -109,3 +109,7 @@ Found a rough transition? Share the runner and version, control device, weapon a
 [View the selected R61 source and offline tests](src/). The installer, verification checks, settings, menu and input code are public. The gameplay, animation, camera and runtime integration remain private. The playable mod is available from [Releases](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/tag/r61-beta).
 
 Total Pain is an independent Reality Overlay project.
+
+**Reality Overlay on LibertyCity**
+
+https://libertycity.net/user/RealityOverlayStudio/
