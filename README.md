@@ -1,6 +1,6 @@
 ![Total Pain R61 Beta by Reality Overlay. A backward dive, two diving shootouts and a roll into aim.](media/total-pain-wide.webp)
 
-# Total Pain — GTA VI Combat Mod · R61 Beta (Dec 24 Update)
+# Total Pain — GTA VI Combat Mod · R61 Beta (Dec 24 Hotfix)
 
 **Expect some jank.**
 
@@ -21,9 +21,11 @@ Dive in slow motion, turn in midair and keep firing after you land. Total Pain a
 3. Click **Install** for a fresh copy or **Update** to keep your settings. Setup verifies the files. Launch the game the way you normally do.
 4. Wait for **TOTAL PAIN · READY** while the game has focus. The menu and weapon wheel may finish loading after your character appears. Total Pain starts enabled on a fresh install.
 
-**Already playing?** Close the game, download the new **Total-Pain-R61-Setup.exe** once, select the same folder and click **Update**. Older installers don’t have the update checker.
+**Already playing?** Close the game and open Setup. Choose **Update available** if offered, or download the latest **Total-Pain-R61-Setup.exe** from GitHub. Select the same folder and click **Update** to keep your settings.
 
 ## Fixed
+
+- **Extra mods folder.** Total Pain now starts on Vodka when you set an extra mods folder in Americas Launcher. If Setup finds a second copy of TotalPain.dll or payne_bridge.dll there, move the duplicate out of the extra folder and try again.
 
 - Getting up after a dive no longer sends a leg swinging sideways. If the dive animation fails to start, you can get back up.
 - Pistols sit more securely in the hand during dives and get-ups. Lucia now aims forward in a dive and can fire her right pistol.
@@ -39,9 +41,11 @@ Dive in slow motion, turn in midair and keep firing after you land. Total Pain a
 
 ## Compatibility
 
-**Tested in this build**
+**What we tested**
 
-The menu and backward dive worked on Vodka 0.9.0 with VISE 0.9.8 and Kerosene, LMB 0.8.1 and LarpCity 1.3.1. Get-ups and rolls also passed on LMB and LarpCity. We didn’t repeat shooting or pistol pairing in these runs. Focus with L3 + R3 still needs a physical controller test.
+On Vodka 0.9.1 with VISE and Americas Launcher 3.5.7, we saw READY on both launches with an empty extra mods folder. We checked F3, a backward dive, getting up and rolling as Lucia. We haven’t tested other mods inside that folder or repeated shooting and pairing tests with this hotfix.
+
+The previous Dec 24 build passed menu and backward dive checks on Vodka 0.9.0 with VISE and Kerosene, LMB 0.8.1 and LarpCity 1.3.1. Get-ups and rolls also passed on LMB and LarpCity. This hotfix changes Setup and startup checks only. LMB and LarpCity haven’t been retested. Focus with L3 + R3 still needs a physical controller test.
 
 **Vodka 0.9.2** starts new profiles with mods off. Enable **native mods** and **Total Pain** in the active profile. Earlier R61 testing covered this version with VISE 0.9.8, Kerosene and ModMee 0.42.3. If you use ModMee, update to **0.42.3**. Versions through 0.42.0 can fail at startup.
 
@@ -120,7 +124,7 @@ Requires an existing Windows x64 game setup. The game and runner are separate. T
 **Installer SHA-256**
 
 ```text
-8a1e30a56780864b5b8407c87040d7bb406edd394b49b53d6211c5a608c964be
+ebb9956451023d4cafea8281e7f2d87763d9f8125297b11044bb841d944f0419
 ```
 
 Found a rough transition? Share the runner and version, control device, weapon and move that led to it. A clip starting just before the issue is especially useful.
