@@ -1,12 +1,12 @@
 ![Total Pain R61 Beta by Reality Overlay. A backward dive, two diving shootouts and a roll into aim.](media/total-pain-wide.webp)
 
-# Total Pain — GTA VI Combat Mod · R61 Beta (ViceHook Hotfix)
+# Total Pain — GTA VI Combat Mod · R61 Beta (Any Runner Update)
 
 **Expect some jank.**
 
 Dive in slow motion, turn in midair and keep firing after you land. Total Pain adds Max Payne 3–style shootdodging, 360° ground aiming, combat rolls and dual pistols to GTA VI single-player on Windows.
 
-[**Download R61 Beta**](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/tag/r61-beta.20261226.1) · [Menu](#in-game-menu) · [Controls](#controls) · [Still open](#still-open) · [Reality Overlay Discord](https://discord.gg/cTsUg5QuBp)
+[**Download R61 Beta**](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/tag/r61-beta.20261227.1) · [Menu](#in-game-menu) · [Controls](#controls) · [Still open](#still-open) · [Reality Overlay Discord](https://discord.gg/cTsUg5QuBp)
 
 **First dive** · Wait for **TOTAL PAIN · READY**, then move and double-tap **Space** or **Cross / A**. Release movement to stay down.
 
@@ -17,19 +17,21 @@ Dive in slow motion, turn in midair and keep firing after you land. Total Pain a
 ## Install
 
 1. Close the game. Download **Total-Pain-R61-Setup.exe** from the **Releases** section of this repository.
-2. Open Setup and select your **VIctory Suspect**, **LMB**, **Vodka** or **LarpCity** folder. If you use Americas Launcher, choose the runner you normally play through. For Suspect, select the main `VIctorySuspect` folder. For Vodka, LMB or LarpCity, select the folder containing `vodka.exe` or `bin/larp.exe`.
+2. Open Setup. Select the folder you launch Tequila, Vodka or Vodka Continued from. For LMB or LarpCity, select the folder containing bin/larp.exe. For VIctory Suspect, choose the main VIctorySuspect folder. In Americas Launcher, choose your active runner.
 3. Click **Install** for a fresh copy or **Update** to keep your settings. Setup verifies the files. Launch the game the way you normally do.
 4. Wait for **TOTAL PAIN · READY** while the game has focus. The menu and weapon wheel may finish loading after your character appears. Total Pain starts enabled on a fresh install.
 
 **Already playing?** Close the game and open Setup. Choose **Update available** if offered, or download the latest **Total-Pain-R61-Setup.exe** from GitHub. Select the same folder and click **Update** to keep your settings.
 
-## Dec 26 · ViceHook hotfix
+## Dec 27 · Any Runner update
 
-Fixed a startup conflict with ViceHook 0.31 and newer that could stop Total Pain with “Another mod is using a part of the game that Total Pain needs.”
+Fixed a startup failure where Setup accepted Tequila but Total Pain never loaded.
 
-Close the game, run the new Setup, choose the same folder and click Update. Your settings are kept.
+Setup now recognizes Vodka Continued even when an older vodka.exe is in the same folder. It can also detect Windows x64 runners outside its built-in list. “Other runner” means Setup found a candidate. The runner must support native mods.
 
 ## Earlier R61 updates
+
+- Fixed a startup conflict with ViceHook 0.31 and newer.
 
 - VIctory Suspect (NVIDIA only) now works with Total Pain. Select the main VIctorySuspect folder in Setup. Each runner version has its own folder, so run Setup again after a Suspect update.
 - Setup now accepts a blank Game Folder in Americas Launcher or Vodka. Total Pain checks the game version when it starts.
@@ -55,9 +57,9 @@ Close the game, run the new Setup, choose the same folder and click Update. Your
 
 **What we tested**
 
-Tested on Vodka 0.9.2 with ViceHook 0.34.0. After updating, we reached READY and checked the F3 menu, a backward dive, get-up and roll as Jason. ViceHook stayed active.
+This build reached READY in game on Tequila 0.7.1 classic and Vodka 0.9.2. Tequila’s experimental native renderer is untested.
 
-This hotfix only changes the startup check. Gameplay and controls are unchanged. We haven’t retested this build on LMB, LarpCity or VIctory Suspect, or with VISE, Kerosene, a controller, weapons or Lucia. Earlier R61 builds were tested on LMB 0.8.1, LarpCity 1.3.1 and VIctory Suspect.
+Earlier R61 builds were tested on Vodka Continued 1.1.2-beta.3, LMB 0.8.1, LarpCity 1.3.1 and VIctory Suspect. The previous Vodka 0.9.2 test included ViceHook 0.34.0. Gameplay and controls are unchanged.
 
 **Vodka 0.9.2** starts new profiles with mods off. Enable **native mods** and **Total Pain** in the active profile. Earlier R61 testing covered this version with VISE 0.9.8, Kerosene and ModMee 0.42.3. If you use ModMee, update to **0.42.3**. Versions through 0.42.0 can fail at startup.
 
@@ -138,14 +140,14 @@ Requires an existing Windows x64 game setup. The game and runner are separate. T
 **Installer SHA-256**
 
 ```text
-fa9826efc51ff6c0c21f64264017c777ba6a0b24496b81a3a448b8960441cee4
+e16dbbd2431e9638d77b1bf7eb9c235af891b648564ee983c5b18325eaa8a800
 ```
 
 Found a rough transition? Share the runner and version, control device, weapon and move that led to it. A clip starting just before the issue is especially useful.
 
 ## Source code
 
-[View the selected R61 source and offline tests](src/). This is a partial source snapshot of R61, including Setup, verification, settings, menu and input code. It may differ from the latest installer. The gameplay, animation, camera and runtime integration remain private. The playable mod is available from [Releases](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/tag/r61-beta.20261226.1).
+[View the selected R61 source and offline tests](src/). This is a partial source snapshot of R61, including Setup, verification, settings, menu and input code. It may differ from the latest installer. The gameplay, animation, camera and runtime integration remain private. The playable mod is available from [Releases](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/tag/r61-beta.20261227.1).
 
 Total Pain is an independent Reality Overlay project.
 
