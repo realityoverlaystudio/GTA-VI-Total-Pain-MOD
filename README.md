@@ -1,12 +1,12 @@
 ![Total Pain R61 Beta by Reality Overlay. A backward dive, two diving shootouts and a roll into aim.](media/total-pain-wide.webp)
 
-# Total Pain — GTA VI Combat Mod · R61 Beta (VIctory Suspect Update)
+# Total Pain — GTA VI Combat Mod · R61 Beta (ViceHook Hotfix)
 
 **Expect some jank.**
 
 Dive in slow motion, turn in midair and keep firing after you land. Total Pain adds Max Payne 3–style shootdodging, 360° ground aiming, combat rolls and dual pistols to GTA VI single-player on Windows.
 
-[**Download R61 Beta**](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/tag/r61-beta-de66f732) · [Menu](#in-game-menu) · [Controls](#controls) · [Still open](#still-open) · [Reality Overlay Discord](https://discord.gg/cTsUg5QuBp)
+[**Download R61 Beta**](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/tag/r61-beta.20261226.1) · [Menu](#in-game-menu) · [Controls](#controls) · [Still open](#still-open) · [Reality Overlay Discord](https://discord.gg/cTsUg5QuBp)
 
 **First dive** · Wait for **TOTAL PAIN · READY**, then move and double-tap **Space** or **Cross / A**. Release movement to stay down.
 
@@ -23,7 +23,13 @@ Dive in slow motion, turn in midair and keep firing after you land. Total Pain a
 
 **Already playing?** Close the game and open Setup. Choose **Update available** if offered, or download the latest **Total-Pain-R61-Setup.exe** from GitHub. Select the same folder and click **Update** to keep your settings.
 
-## New in this build
+## Dec 26 · ViceHook hotfix
+
+Fixed a startup conflict with ViceHook 0.31 and newer that could stop Total Pain with “Another mod is using a part of the game that Total Pain needs.”
+
+Close the game, run the new Setup, choose the same folder and click Update. Your settings are kept.
+
+## Earlier R61 updates
 
 - VIctory Suspect (NVIDIA only) now works with Total Pain. Select the main VIctorySuspect folder in Setup. Each runner version has its own folder, so run Setup again after a Suspect update.
 - Setup now accepts a blank Game Folder in Americas Launcher or Vodka. Total Pain checks the game version when it starts.
@@ -49,7 +55,9 @@ Dive in slow motion, turn in midair and keep firing after you land. Total Pain a
 
 **What we tested**
 
-The creator reported a successful in-game test on VIctory Suspect. We also checked version selection, installation, verification and removal in test folders. Earlier R61 builds were tested in game on Vodka, LMB 0.8.1 and LarpCity 1.3.1. Those three runners have not had a fresh gameplay test with this installer. The gameplay files are unchanged.
+Tested on Vodka 0.9.2 with ViceHook 0.34.0. After updating, we reached READY and checked the F3 menu, a backward dive, get-up and roll as Jason. ViceHook stayed active.
+
+This hotfix only changes the startup check. Gameplay and controls are unchanged. We haven’t retested this build on LMB, LarpCity or VIctory Suspect, or with VISE, Kerosene, a controller, weapons or Lucia. Earlier R61 builds were tested on LMB 0.8.1, LarpCity 1.3.1 and VIctory Suspect.
 
 **Vodka 0.9.2** starts new profiles with mods off. Enable **native mods** and **Total Pain** in the active profile. Earlier R61 testing covered this version with VISE 0.9.8, Kerosene and ModMee 0.42.3. If you use ModMee, update to **0.42.3**. Versions through 0.42.0 can fail at startup.
 
@@ -130,14 +138,14 @@ Requires an existing Windows x64 game setup. The game and runner are separate. T
 **Installer SHA-256**
 
 ```text
-de66f7325a41ca1a94e4e8a2b74446995048100fc296d98b4c32e74aa325061e
+fa9826efc51ff6c0c21f64264017c777ba6a0b24496b81a3a448b8960441cee4
 ```
 
 Found a rough transition? Share the runner and version, control device, weapon and move that led to it. A clip starting just before the issue is especially useful.
 
 ## Source code
 
-[View the selected R61 source and offline tests](src/). This is a partial source snapshot of R61, including Setup, verification, settings, menu and input code. It may differ from the latest installer. The gameplay, animation, camera and runtime integration remain private. The playable mod is available from [Releases](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/tag/r61-beta-de66f732).
+[View the selected R61 source and offline tests](src/). This is a partial source snapshot of R61, including Setup, verification, settings, menu and input code. It may differ from the latest installer. The gameplay, animation, camera and runtime integration remain private. The playable mod is available from [Releases](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/tag/r61-beta.20261226.1).
 
 Total Pain is an independent Reality Overlay project.
 
