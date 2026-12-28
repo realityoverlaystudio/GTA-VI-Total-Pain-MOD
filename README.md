@@ -156,5 +156,3 @@ Total Pain is an independent Reality Overlay project.
 https://libertycity.net/user/RealityOverlayStudio/
 
 ViceMods author verification · VM-AMQREE
-
-VIper proof-of-ownership code grant user RealityOverlayStudio all permissions (49193fc6b735)
